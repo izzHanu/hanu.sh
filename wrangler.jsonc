@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hanu-sh",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "hanu-sh"
+    }
+  ],
+  "routes": [
+    { "pattern": "hanu.sh/*", "zone_name": "hanu.sh" },
+    { "pattern": "www.hanu.sh/*", "zone_name": "hanu.sh" },
+    { "pattern": "ui.hanu.sh/*", "zone_name": "hanu.sh" }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

@@ -104,7 +104,6 @@ export async function fetchXProfile(handle: string): Promise<XProfile | null> {
 
   try {
     const response = await fetch(`${ENDPOINT}?user=${encodeURIComponent(username)}`, {
-      next: { revalidate: 300 },
       headers: { Accept: "application/json" },
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });
