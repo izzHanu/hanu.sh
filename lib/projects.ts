@@ -9,6 +9,12 @@ export type Project = {
 export const projects: Project[] = [
 
   {
+    name: "dotstore",
+    href: "https://dotstore.io",
+    logo: "https://dotstore.io/favicon.ico",
+    visibility: "active",
+  },
+  {
     name: "tiptop",
     href: "https://usetiptop.com",
     logo: "https://wiral.app/icon.svg",

@@ -1,6 +1,7 @@
 export type Domain = { name: string; href: string; logo?: string };
 
 export const domains: Domain[] = [
+  { name: "dotstore.io", href: "https://dotstore.io", logo: "https://dotstore.io/favicon.ico" },
   { name: "drawi.ai", href: "https://drawi.ai", logo: "https://drawi.ai/favicon.ico" },
     { name: "kollab.to", href: "https://drawi.ai", logo: "https://kollab.to/favicon.ico" },
 

@@ -131,7 +131,7 @@ export default function HomePage() {
 
       <section className="mt-8 max-w-[58ch] text-base leading-relaxed text-fg/90">
         <p>
-          21 y.o. fullstack eng with design eyes. now probably a jack of all trades. currently building <ExternalLink href="https://usetiptop.com">tiptop</ExternalLink> to solve distribution for every builder.
+          21 y.o. fullstack eng with design eyes. now probably a jack of all trades. currently building <ExternalLink href="https://dotstore.io">dotstore</ExternalLink>, the store and launchpad for web apps, SaaS and AI agents.
           
         </p>
       </section>
