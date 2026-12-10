@@ -33,6 +33,14 @@ export default {
         line: "rgb(var(--color-line) / <alpha-value>)",
         surface: "rgb(var(--color-surface) / <alpha-value>)",
         link: "rgb(var(--color-link) / <alpha-value>)",
+        // Riso inks for /latest.
+        ink: {
+          blue: "#3255A4",
+          pink: "#FF48B0",
+          yellow: "#FFE800",
+          green: "#00A95C",
+          orange: "#FF6C2F",
+        },
       },
     },
   },

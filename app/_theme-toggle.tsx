@@ -86,9 +86,8 @@ import { usePathname } from "next/navigation";
 
 export function SiteThemeToggle() {
   const pathname = usePathname();
-  const isHomePage = pathname === "/";
-
-  if (isHomePage) return null;
+  // The home page uses the avatar as its switch; /latest is print-only light.
+  if (pathname === "/" || pathname === "/latest") return null;
 
   return <ThemeToggleButton />;
 }

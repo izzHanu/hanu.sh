@@ -3,6 +3,7 @@ export type Project = {
   href: string;
   logo: string;
   logoSize?: "small" | "big";
+  blurb?: string;
   visibility: "active" | "inactive" | "closed";
 };
 
@@ -12,12 +13,14 @@ export const projects: Project[] = [
     name: "dotstore",
     href: "https://dotstore.io",
     logo: "https://dotstore.io/favicon.ico",
+    blurb: "the store and launchpad for web apps, SaaS and AI agents",
     visibility: "active",
   },
   {
     name: "tiptop",
     href: "https://usetiptop.com",
     logo: "https://wiral.app/icon.svg",
+    blurb: "all in one distribution os for founders",
     visibility: "active",
   },
   {
